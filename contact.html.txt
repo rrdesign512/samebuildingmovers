@@ -1,0 +1,40 @@
+<!-- This content can go within the same file using anchors or as a separate page -->
+
+<div class="main-content" id="contact">
+  <h1>Contact & Schedule Your Move</h1>
+  <p>Get in touch with Kevin directly to book your move. We specialize in same-building, apartment-to-apartment, and condo moves throughout Central Austin.</p>
+
+  <form action="#" method="post">
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required style="width:100%; padding:10px; margin:10px 0;"><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required style="width:100%; padding:10px; margin:10px 0;"><br>
+
+    <label for="phone">Phone:</label><br>
+    <input type="tel" id="phone" name="phone" required style="width:100%; padding:10px; margin:10px 0;"><br>
+
+    <label for="move-type">Type of Move:</label><br>
+    <select id="move-type" name="move-type" style="width:100%; padding:10px; margin:10px 0;">
+      <option value="same-building">Same Building (Apartment/Condo)</option>
+      <option value="local">Local Move (Under 10 miles)</option>
+      <option value="furniture">Furniture Only</option>
+    </select><br>
+
+    <label for="date">Preferred Move Date:</label><br>
+    <input type="date" id="date" name="date" style="width:100%; padding:10px; margin:10px 0;"><br>
+
+    <label for="message">Additional Details:</label><br>
+    <textarea id="message" name="message" rows="4" style="width:100%; padding:10px; margin:10px 0;"></textarea><br>
+
+    <button type="submit" style="background-color:#e74c3c; color:white; padding:12px 20px; border:none; border-radius:5px; cursor:pointer;">Submit Request</button>
+  </form>
+
+  <div style="margin-top:40px;">
+    <h3>Contact Information</h3>
+    <p><strong>Phone:</strong> (512) 555-7890</p>
+    <p><strong>Email:</strong> kevin@samebuildingmovers.com</p>
+    <p><strong>Location:</strong> Centrally located in Central Austin, TX — Serving downtown, UT, Hyde Park, East Austin, and surrounding areas.</p>
+    <p><strong>Hours:</strong> Mon-Sat: 7:00 AM – 7:00 PM | Sun: By appointment</p>
+  </div>
+</div>

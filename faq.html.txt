@@ -1,0 +1,40 @@
+<!-- FAQ Section -->
+
+<div class="main-content" id="faq">
+  <h1>Frequently Asked Questions</h1>
+
+  <div style="margin:20px 0;">
+    <h3>What types of moves do you specialize in?</h3>
+    <p>We specialize in intra-building moves (e.g., apartment to apartment within the same complex), local relocations within 10 miles, and furniture delivery/setup.</p>
+  </div>
+
+  <div style="margin:20px 0;">
+    <h3>Are your movers insured?</h3>
+    <p>Yes, Same Building Movers is fully insured to protect your belongings during transit. We also carry liability insurance for your peace of mind.</p>
+  </div>
+
+  <div style="margin:20px 0;">
+    <h3>Do you provide packing services?</h3>
+    <p>We offer basic packing services for fragile or high-value items. Full-service packing is available upon request for an additional fee.</p>
+  </div>
+
+  <div style="margin:20px 0;">
+    <h3>How far in advance should I book?</h3>
+    <p>We recommend booking at least 3–7 days in advance, especially during weekends or summer months. Same-day service may be available based on availability.</p>
+  </div>
+
+  <div style="margin:20px 0;">
+    <h3>What areas do you serve?</h3>
+    <p>We are centrally located in Central Austin and serve downtown, UT, Hyde Park, Hancock, East Austin, South Congress, and surrounding neighborhoods.</p>
+  </div>
+
+  <div style="margin:20px 0;">
+    <h3>How are your rates determined?</h3>
+    <p>Our rates are based on the volume of items, distance (if applicable), and labor time. We offer transparent, hourly or flat-rate pricing with no hidden fees.</p>
+  </div>
+
+  <div style="margin:20px 0;">
+    <h3>Can you move heavy or bulky items like pianos or safes?</h3>
+    <p>We handle heavy furniture and large appliances. For specialty items like pianos, we partner with trusted experts and can coordinate the move.</p>
+  </div>
+</div>
